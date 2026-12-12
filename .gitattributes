@@ -1,0 +1,2 @@
+# Official HTML must stay byte-for-byte identical to the Verkhovna Rada file.
+acts/**/source.htm -text
