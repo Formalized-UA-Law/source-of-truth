@@ -15,5 +15,6 @@
   "path": "acts/8073-10/source.htm",
   "sha256": "3293361485b42657a2fd5fc686e196c3d4987e95e2076b4b0251d962e25759b0",
   "size": 2716471,
-  "charset": "utf-8"
+  "charset": "utf-8",
+  "markdown_path": "acts/8073-10/text.md"
 }
