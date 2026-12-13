@@ -1,0 +1,21 @@
+{
+  "nreg": "2755-17",
+  "registration_number": "2755-VI",
+  "title": "Податковий кодекс України",
+  "type_code": 21,
+  "type": "Кодекс України",
+  "status_code": 5,
+  "status": "Чинний",
+  "adopted_on": "2010-12-02",
+  "edition_date": "2026-11-28",
+  "dokid": 338198,
+  "source_filename": "d338198.htm",
+  "source_url": "https://data.rada.gov.ua/ogd/zak/perv/text/d338198.htm",
+  "card_url": "https://zakon.rada.gov.ua/laws/show/2755-17",
+  "path": "acts/2755-17/source.htm",
+  "sha256": "37a59d1c719e3dbb171ceca99bd73172e13bda2dec6217d22c920f82a5cba81c",
+  "size": 9497814,
+  "charset": "utf-8",
+  "retrieved_at": "2026-12-13T23:19:53Z",
+  "markdown_path": "acts/2755-17/text.md"
+}
